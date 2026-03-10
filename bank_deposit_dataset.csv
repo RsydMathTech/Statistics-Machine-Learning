@@ -1,0 +1,11 @@
+age,income,balance,previous_campaign,subscribed
+25,4,1.0,0,No
+32,7,5.0,1,Yes
+45,10,8.0,2,Yes
+29,3,0.5,0,No
+51,12,15.0,3,Yes
+40,8,6.0,1,Yes
+36,6,4.0,1,Yes
+28,2,0.2,0,No
+48,11,10.0,2,Yes
+33,5,3.0,1,No
